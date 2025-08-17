@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defina Variáveis de tamanho</title>
+    <link rel="stylesheet" href="Defina.css">
+</head>
+<body>
+<section>
+    <h1>Bem-vindo ao Site</h1>
+    <p>Este é um exemplo de layout responsivo usando variáveis CSS para fontes e espaçamentos.</p>
+  </section>
+
+  <section>
+    <h2>Seção de Conteúdo</h2>
+    <p>Ao redimensionar a tela, os tamanhos de texto e espaçamentos mudam automaticamente para melhorar a leitura.</p>
+  </section>
+
+  <section>
+    <h2>Outra Seção</h2>
+    <p>Essa abordagem facilita a manutenção do design, garantindo consistência em diferentes dispositivos.</p>
+  </section>
+</body>
+</html>
+
+:root {
+  /* Fontes (padrão: pequena) */
+  --font-size-sm: 0.875rem; /* 14px */
+  --font-size-md: 1rem;     /* 16px */
+  --font-size-lg: 1.25rem;  /* 20px */
+  --font-size-xl: 1.5rem;   /* 24px */
+
+  /* Espaçamentos (padrão: pequena) */
+  --spacing-xs: 0.5rem;   /* 8px */
+  --spacing-sm: 1rem;     /* 16px */
+  --spacing-md: 1.5rem;   /* 24px */
+  --spacing-lg: 2rem;     /* 32px */
+}
+
+/* Telas médias */
+@media (min-width: 768px) {
+  :root {
+    --font-size-sm: 1rem;     /* 16px */
+    --font-size-md: 1.125rem; /* 18px */
+    --font-size-lg: 1.5rem;   /* 24px */
+    --font-size-xl: 2rem;     /* 32px */
+
+    --spacing-xs: 0.75rem;  /* 12px */
+    --spacing-sm: 1.25rem;  /* 20px */
+    --spacing-md: 2rem;     /* 32px */
+    --spacing-lg: 3rem;     /* 48px */
+  }
+}
+
+/* Telas grandes */
+@media (min-width: 1200px) {
+  :root {
+    --font-size-sm: 1.125rem; /* 18px */
+    --font-size-md: 1.25rem;  /* 20px */
+    --font-size-lg: 1.75rem;  /* 28px */
+    --font-size-xl: 2.5rem;   /* 40px */
+
+    --spacing-xs: 1rem;    /* 16px */
+    --spacing-sm: 1.5rem;  /* 24px */
+    --spacing-md: 2.5rem;  /* 40px */
+    --spacing-lg: 4rem;    /* 64px */
+  }
+}
+
+/* Estilos globais */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: var(--font-size-md);
+  margin: var(--spacing-sm);
+}
+
+/* Cabeçalhos */
+h1 {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-md);
+}
+
+h2 {
+  font-size: var(--font-size-lg);
+  margin-bottom: var(--spacing-sm);
+}
+
+h3 {
+  font-size: var(--font-size-md);
+  margin-bottom: var(--spacing-xs);
+}
+
+/* Parágrafos */
+p {
+  font-size: var(--font-size-sm);
+  margin-bottom: var(--spacing-sm);
+  line-height: 1.6;
+}
+
+/* Seções */
+section {
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+/* Exemplo para cards */
+.card {
+  padding: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+  background: #f9f9f9;
+  border-radius: 6px;
+}
